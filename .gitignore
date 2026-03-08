@@ -21,3 +21,4 @@ Thumbs.db
 .idea/
 *.suo
 *.user
+.autonomous/
