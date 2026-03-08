@@ -1,0 +1,23 @@
+node_modules/
+dist-electron/
+dist-renderer/
+release/
+
+# SQLite 資料庫（使用者資料，不應進版本控制）
+*.db
+*.db-shm
+*.db-wal
+
+# 環境變數
+.env
+.env.local
+
+# 系統檔
+.DS_Store
+Thumbs.db
+
+# 編輯器
+.vscode/
+.idea/
+*.suo
+*.user
